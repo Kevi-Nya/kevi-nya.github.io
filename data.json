@@ -62,11 +62,10 @@
       "tag_1": "体重"
     },
     {
-      "content": "和 momo 出去吃滨寿司，好吃喵～🥰",
-      "note_date": "2026-08-02",
-      "mood": "Happy",
-      "tag_1": "寿司",
-      "tag_2": "momo"
+      "content": "要不要买小电驴呢，买了又怕没地方充电喵🤔",
+      "note_date": "2026-12-14",
+      "mood": "Thinking",
+      "tag_1": "交通"
     },
     {
       "content": "早上上称发现自己比想象中的轻一些🪶",
@@ -75,11 +74,11 @@
       "tag_1": "体重"
     },
     {
-      "content": "顾问好难做，emo想跳槽ing😭",
-      "note_date": "2026-07-31",
-      "mood": "Sad",
-      "tag_1": "工作",
-      "tag_2": "低谷"
+      "content": "和 momo 出去吃滨寿司，好吃喵～🥰",
+      "note_date": "2026-08-02",
+      "mood": "Happy",
+      "tag_1": "寿司",
+      "tag_2": "momo"
     },
     {
       "content": "又是无聊的周一，但领导不在公司😑",
@@ -156,6 +155,13 @@
       "mood": "Happy",
       "tag_1": "新工作",
       "tag_2": "林业"
+    },
+    {
+      "content": "顾问好难做，emo想跳槽ing😭",
+      "note_date": "2026-07-31",
+      "mood": "Sad",
+      "tag_1": "工作",
+      "tag_2": "低谷"
     }
   ],
   "thoughts": [
